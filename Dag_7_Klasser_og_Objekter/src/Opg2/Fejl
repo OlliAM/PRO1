@@ -1,0 +1,22 @@
+public Hund class        *Skal skrives som public class Hund*
+{
+    // attribut variable
+    private string navn;   *String skal være med stort S*
+    private Int nummer;    *int skal være med lille i
+    public Hund(String n; int nr) {     *Semikolon skal være komma*
+        navn = n;
+        nummer = nr;
+    }
+
+    public setNavn(String navn) {   *mangler returværdi*
+        navn = navn;    *reference til klassevariablen skal bruge this.navn, eller parameteren skal have et andet navn*
+    }
+
+    public void getNavn() {     *returværdi skal være String*
+        return Navn;    *navn variabel er skrevet med stort n*
+    }
+
+    public int getNummer {  *mangler parenteser*
+        return nummer;
+    }
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Biludstilling/Biludstilling.iml" filepath="$PROJECT_DIR$/Biludstilling/Biludstilling.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_0_Intro/Dag_0_Intro.iml" filepath="$PROJECT_DIR$/Dag_0_Intro/Dag_0_Intro.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_12_Statiske_Klasser/Dag_12_Statiske_Klasser.iml" filepath="$PROJECT_DIR$/Dag_12_Statiske_Klasser/Dag_12_Statiske_Klasser.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_13_Static_Og_Dato_Tid/Dag_13_Static_Og_Dato_Tid.iml" filepath="$PROJECT_DIR$/Dag_13_Static_Og_Dato_Tid/Dag_13_Static_Og_Dato_Tid.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_14_ArrayLists/Dag_14_ArrayLists.iml" filepath="$PROJECT_DIR$/Dag_14_ArrayLists/Dag_14_ArrayLists.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_15_Mere_GUI/Dag_15_Mere_GUI.iml" filepath="$PROJECT_DIR$/Dag_15_Mere_GUI/Dag_15_Mere_GUI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_16_Endnu_Mere_GUI/Dag_16_Endnu_Mere_GUI.iml" filepath="$PROJECT_DIR$/Dag_16_Endnu_Mere_GUI/Dag_16_Endnu_Mere_GUI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_20_Flere_Klasseforbindelser/Dag_18_Flere_Klasseforbindelser.iml" filepath="$PROJECT_DIR$/Dag_20_Flere_Klasseforbindelser/Dag_18_Flere_Klasseforbindelser.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_19_Klasseforbindelser/Dag_19_Klasseforbindelser.iml" filepath="$PROJECT_DIR$/Dag_19_Klasseforbindelser/Dag_19_Klasseforbindelser.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_1_Simple_Programmer/Dag_1_Simple_Programmer.iml" filepath="$PROJECT_DIR$/Dag_1_Simple_Programmer/Dag_1_Simple_Programmer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_21_Arkitektur/Dag_21_Arkitektur.iml" filepath="$PROJECT_DIR$/Dag_21_Arkitektur/Dag_21_Arkitektur.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_22_Exceptions_Og_Filer/Dag_22_Exceptions_Og_Filer.iml" filepath="$PROJECT_DIR$/Dag_22_Exceptions_Og_Filer/Dag_22_Exceptions_Og_Filer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_25_Sogning/Dag_25_Sogning.iml" filepath="$PROJECT_DIR$/Dag_25_Sogning/Dag_25_Sogning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_2_Scanner/Dag_2_Scanner.iml" filepath="$PROJECT_DIR$/Dag_2_Scanner/Dag_2_Scanner.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_31_Sortering/Dag_31_Sortering.iml" filepath="$PROJECT_DIR$/Dag_31_Sortering/Dag_31_Sortering.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_32_Fletning/Dag_32_Fletning.iml" filepath="$PROJECT_DIR$/Dag_32_Fletning/Dag_32_Fletning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_3_Selektion/Dag_3_Selektion.iml" filepath="$PROJECT_DIR$/Dag_3_Selektion/Dag_3_Selektion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_4_While/Dag_4_While.iml" filepath="$PROJECT_DIR$/Dag_4_While/Dag_4_While.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_5_For_Loops/Dag_5_If_Loops.iml" filepath="$PROJECT_DIR$/Dag_5_For_Loops/Dag_5_If_Loops.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_6_Arrays/Dag_6_Arrays.iml" filepath="$PROJECT_DIR$/Dag_6_Arrays/Dag_6_Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_7_Klasser_og_Objekter/Dag_7_Klasser_og_Moduler.iml" filepath="$PROJECT_DIR$/Dag_7_Klasser_og_Objekter/Dag_7_Klasser_og_Moduler.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dag_8_Loops_Workshop/Dag_8_Loops_Workshop.iml" filepath="$PROJECT_DIR$/Dag_8_Loops_Workshop/Dag_8_Loops_Workshop.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ekstra/Ekstra.iml" filepath="$PROJECT_DIR$/Ekstra/Ekstra.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Pro1.iml" filepath="$PROJECT_DIR$/Pro1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Projekt_2_Yatzy_Base/Projekt2_Yatzy_Base.iml" filepath="$PROJECT_DIR$/Projekt_2_Yatzy_Base/Projekt2_Yatzy_Base.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Projekt_1_Terningespil/Projekt_1_Terningespil.iml" filepath="$PROJECT_DIR$/Projekt_1_Terningespil/Projekt_1_Terningespil.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Projekt_2_Yatzy/Projekt_2_Yatzy.iml" filepath="$PROJECT_DIR$/Projekt_2_Yatzy/Projekt_2_Yatzy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Projekt_3_Arkitektur/Projekt_3_Arkitektur.iml" filepath="$PROJECT_DIR$/Projekt_3_Arkitektur/Projekt_3_Arkitektur.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sebastian-Template/Sebastian-Template.iml" filepath="$PROJECT_DIR$/Sebastian-Template/Sebastian-Template.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SemProveEksempel1/SemProveEksempel1.iml" filepath="$PROJECT_DIR$/SemProveEksempel1/SemProveEksempel1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SemProveEksempel2/SemProveEksempel2.iml" filepath="$PROJECT_DIR$/SemProveEksempel2/SemProveEksempel2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SemesterProveSkabelon/SemesterProveSkabelon.iml" filepath="$PROJECT_DIR$/SemesterProveSkabelon/SemesterProveSkabelon.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Semesterprove2/Semesterprove2.iml" filepath="$PROJECT_DIR$/Semesterprove2/Semesterprove2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Semesterprove2018/Semesterprove2018.iml" filepath="$PROJECT_DIR$/Semesterprove2018/Semesterprove2018.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Semesterprover/Semesterprover.iml" filepath="$PROJECT_DIR$/Semesterprover/Semesterprover.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Studiestartsprove/Studiestartsprove.iml" filepath="$PROJECT_DIR$/Studiestartsprove/Studiestartsprove.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sys_1/Sys_1.iml" filepath="$PROJECT_DIR$/Sys_1/Sys_1.iml" />
+    </modules>
+  </component>
+</project>

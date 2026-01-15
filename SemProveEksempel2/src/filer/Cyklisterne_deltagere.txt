@@ -1,0 +1,3 @@
+Ole 12345678, 45 km, badges: 25 km på en dag, 2 dage i træk, 
+Per 12341234, 25 km, badges: 25 km på en dag, 
+Anna 12344321, 0 km, badges: - ingen badges -
